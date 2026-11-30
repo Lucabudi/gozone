@@ -1,14 +1,23 @@
 import { HeroSection } from '../../Components/HeroSection';
-import { Button, Section, SectionHeader } from '../../Components/Ui';
+import ClimateStories from '../../Components/StoriesClimate';
+import { FadeIn, Section, SectionHeader } from '../../Components/Ui';
+import { STORIES } from '../../data/stories';
 
-// TODO: pagina ancora senza contenuti.
 export default function StorieDiClima() {
   return (
     <>
       <HeroSection title="Storie di Clima" />
-      <Section size="sm" containerClassName="text-center">
-        <SectionHeader eyebrow="Storie di clima" title="Le storie sono in arrivo" />
-        <Button to="/">Torna alla home</Button>
+      <Section>
+        <FadeIn>
+          <SectionHeader
+            eyebrow="Storie di clima"
+            title="Racconti, riflessioni e notizie"
+            intro="Le nostre storie su clima, salute mentale e comunità."
+          />
+        </FadeIn>
+        <FadeIn delay={0.15}>
+          <ClimateStories stories={STORIES} />
+        </FadeIn>
       </Section>
     </>
   );

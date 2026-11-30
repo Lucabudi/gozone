@@ -9,6 +9,7 @@ import EconomicZone from './Pages/CosaFacciamo/EconomicZone';
 import Projects from './Pages/CosaFacciamo/Projects';
 import SportelloPage from './Pages/Sportello';
 import StorieDiClima from './Pages/StorieDiClima';
+import Articolo from './Pages/StorieDiClima/Articolo';
 import RisorseBiblioteca from './Pages/Risorse';
 import NotFound from './Pages/NotFound';
 
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="/cosa-facciamo/progetti" element={<Projects />} />
           <Route path="/sportello-psicologico" element={<SportelloPage />} />
           <Route path="/storie-di-clima" element={<StorieDiClima />} />
+          <Route path="/storie-di-clima/:slug" element={<Articolo />} />
           <Route path="/risorse" element={<RisorseBiblioteca />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
