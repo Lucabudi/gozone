@@ -50,10 +50,10 @@ export default function Articolo() {
 
           {article.references && article.references.length > 0 && (
             <footer className="mt-14 border-t border-line pt-8">
-              <h2 className="mb-5 font-display text-xl font-semibold text-brand-900">Bibliografia</h2>
-              <ul className="space-y-3 text-sm leading-relaxed text-muted [&_a]:break-all [&_a]:text-accent [&_a]:hover:underline">
+              <h2 className="mb-4 font-display text-lg font-semibold text-brand-900">Bibliografia</h2>
+              <ul className="gap-x-8 text-xs leading-snug text-muted sm:columns-2 [&_a]:break-all [&_a]:text-accent [&_a]:hover:underline">
                 {article.references.map((ref, i) => (
-                  <li key={i} className="pl-6 -indent-6">
+                  <li key={i} className="mb-1.5 break-inside-avoid pl-5 -indent-5">
                     {ref}
                   </li>
                 ))}
