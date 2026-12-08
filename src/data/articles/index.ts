@@ -1,10 +1,10 @@
-import { ecoAnsiaCop31 } from './eco-ansia-cop31';
+import { cop31Antalya } from './cop31-antalya';
 import type { Article } from './types';
 
 export type { Article } from './types';
 
 /** Articoli di "Storie di Clima", dal più recente. Per aggiungerne uno: crea un file in questa cartella e aggiungilo qui. */
-export const ARTICLES: Article[] = [ecoAnsiaCop31].sort((a, b) => b.date.localeCompare(a.date));
+export const ARTICLES: Article[] = [cop31Antalya].sort((a, b) => b.date.localeCompare(a.date));
 
 export const articlePath = (a: Article) => `/storie-di-clima/${a.slug}`;
 
